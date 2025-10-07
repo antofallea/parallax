@@ -1,0 +1,99 @@
+{
+  "atoms": [
+    "iris",
+    "nox",
+    "iris_copy",
+    "nox_copy",
+    "current"
+  ],
+  "rules": {
+    "source": {
+      "one": [
+        "iris",
+        "nox"
+      ]
+    },
+    "iris_recorder": {
+      "implies": [
+        "iris_copy",
+        {
+          "not": "nox_copy"
+        }
+      ]
+    }
+  },
+  "questions": {
+    "archive": {
+      "any": [
+        {
+          "all": [
+            "iris",
+            "iris_copy"
+          ]
+        },
+        {
+          "all": [
+            "nox",
+            "nox_copy"
+          ]
+        }
+      ]
+    },
+    "single": {
+      "not": {
+        "all": [
+          "iris_copy",
+          "nox_copy"
+        ]
+      }
+    },
+    "signal": {
+      "any": [
+        "iris",
+        "nox"
+      ]
+    }
+  },
+  "probes": {
+    "ping": {
+      "expr": "iris",
+      "cost": 1,
+      "prompt": "Il segnale porta la firma di IRIS?"
+    },
+    "disk_i": {
+      "expr": "iris_copy",
+      "cost": 2,
+      "prompt": "Il disco di IRIS contiene una copia integra?"
+    },
+    "disk_n": {
+      "expr": "nox_copy",
+      "cost": 2,
+      "prompt": "Il disco di NOX contiene una copia integra?"
+    },
+    "current": {
+      "expr": "current",
+      "cost": 1,
+      "prompt": "La corrente si muove verso est?"
+    },
+    "recover": {
+      "expr": {
+        "any": [
+          {
+            "all": [
+              "iris",
+              "iris_copy"
+            ]
+          },
+          {
+            "all": [
+              "nox",
+              "nox_copy"
+            ]
+          }
+        ]
+      },
+      "cost": 5,
+      "prompt": "L’archivio sul veicolo che trasmette è integro?"
+    }
+  }
+}
