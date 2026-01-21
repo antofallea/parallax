@@ -12,3 +12,6 @@ dependencies = ["rift-worlds>=0.1,<0.2"]
 
 [tool.setuptools]
 packages = ["parallax"]
+
+[project.scripts]
+parallax = "parallax.__main__:main"
