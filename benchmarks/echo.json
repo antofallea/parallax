@@ -1,0 +1,56 @@
+{
+  "case": "echo",
+  "units": "synthetic credits",
+  "best_fixed": {
+    "cost": 5,
+    "probes": [
+      "ping",
+      "disk_i",
+      "disk_n"
+    ]
+  },
+  "adaptive": {
+    "status": "ask",
+    "worlds": 12,
+    "worst": 3,
+    "probe": "ping",
+    "cost": 1,
+    "prompt": "Il segnale porta la firma di IRIS?",
+    "yes": {
+      "status": "ask",
+      "worlds": 6,
+      "worst": 2,
+      "probe": "disk_i",
+      "cost": 2,
+      "prompt": "Il disco di IRIS contiene una copia integra?",
+      "yes": {
+        "status": "true",
+        "worlds": 2,
+        "worst": 0
+      },
+      "no": {
+        "status": "false",
+        "worlds": 4,
+        "worst": 0
+      }
+    },
+    "no": {
+      "status": "ask",
+      "worlds": 6,
+      "worst": 2,
+      "probe": "disk_n",
+      "cost": 2,
+      "prompt": "Il disco di NOX contiene una copia integra?",
+      "yes": {
+        "status": "true",
+        "worlds": 2,
+        "worst": 0
+      },
+      "no": {
+        "status": "false",
+        "worlds": 4,
+        "worst": 0
+      }
+    }
+  }
+}
