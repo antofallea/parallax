@@ -16,6 +16,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: ${{ github.repository_owner }}/rift
+          ref: 8e40448784b1a6e6f6df001209ce6b4c88621704
           path: rift
       - uses: actions/setup-python@v5
         with:
