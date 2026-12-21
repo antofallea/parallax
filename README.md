@@ -1,5 +1,19 @@
 # PARALLAX
 
+<p align="left">
+  <a href="https://github.com/antofallea/parallax/actions/workflows/checks.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/antofallea/parallax/checks.yml?style=for-the-badge&label=CI&logo=githubactions" alt="CI" />
+  </a>
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.11+" />
+  <img src="https://img.shields.io/badge/Planner-Adaptive_Minimax-f59e0b?style=for-the-badge" alt="Adaptive Minimax Planner" />
+  <a href="https://github.com/antofallea/rift">
+    <img src="https://img.shields.io/badge/Built_On-RIFT_Worlds-7c3aed?style=for-the-badge" alt="Built on RIFT" />
+  </a>
+  <a href="https://github.com/antofallea/abyss">
+    <img src="https://img.shields.io/badge/Ecosystem-ABYSS_Stack-0ea5e9?style=for-the-badge" alt="ABYSS Stack" />
+  </a>
+</p>
+
 **Which observation is worth buying next?**
 
 Compute a contingent plan for a Boolean question over RIFT worlds. Costs are
